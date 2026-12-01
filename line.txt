@@ -1,1 +1,1 @@
-fixed the build; it now fails in a new and more exciting place, which is basically what progress looks like
+fix(waf): disable Friday's AI DDoS shield after it kept Monday's dashboards green by heroically banning every paying customer
