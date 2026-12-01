@@ -1,8 +1,8 @@
-"""Deterministic entry emitter for The Monday Morning Commit Message competition.
+"""Deterministic entry runner for The Monday Morning Commit Message bounty.
 
-Reads ``line.txt`` from the directory containing this module and writes its
-exact byte sequence to ``entry.txt`` inside ``MAKEFUN_OUTPUT_DIR`` (or
-``/output`` when unset), ensuring world-readable ``0644`` permissions.
+Reads ``line.txt`` from beside this script and copies its exact bytes to
+``entry.txt`` in ``MAKEFUN_OUTPUT_DIR`` (defaulting to ``/output``), with
+mode ``0644`` so the output is readable by everyone.
 """
 
 import os
